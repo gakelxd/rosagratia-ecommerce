@@ -2,7 +2,21 @@
 
 Loja de semijoias católicas da Rosagratia, com peças prontas e peças montadas pelo cliente em 3D.
 
-**Situação:** especificação. Ainda não há código da loja.
+**Situação:** fase 0 (fundação). Há app base, login do painel e testes; ainda não há produtos à venda.
+
+## Rodar na sua máquina
+
+Precisa de Node 24.15 ou mais novo e do Docker aberto.
+
+```sh
+npm ci
+npm run db:start   # a primeira vez baixa as imagens e demora
+npm run db:env     # cria .env.local com as chaves locais
+npm run admin:criar -- voce@exemplo.com
+npm run dev        # http://localhost:3000 e /admin
+```
+
+Os demais comandos e as regras do código estão no [CLAUDE.md](CLAUDE.md).
 
 ## Documentação
 

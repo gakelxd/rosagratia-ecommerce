@@ -9,7 +9,7 @@ Versões são as atuais em 19/12/2026. Fixe no `package.json` o que for instalad
 | App | Next.js 16 (App Router), React 19 | Na versão 16, o antigo `middleware.ts` chama-se `proxy.ts` |
 | 3D | three, React Three Fiber 9, drei | R3F 9.8 aceita React até 19.3; não subir o React sem conferir |
 | Estado no cliente | Zustand | Já usado pelo configurador |
-| Interface | Tailwind 4 + shadcn/ui | A cena 3D mantém seu CSS, isolado por componente |
+| Interface | Tailwind 4 + shadcn/ui | A cena 3D mantém seu CSS, isolado por componente. O shadcn/ui entra com o painel de produtos, na fase 1 |
 | Dados, login, arquivos | Supabase (Postgres, Auth, Storage) | Região `sa-east-1` |
 | Validação | Zod | Em toda entrada externa |
 | Pagamento | SDK oficial `mercadopago` | Só no servidor |
